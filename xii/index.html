@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="id">
+<link rel="stylesheet" href="style.css">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Website Kelas XII TKJ - SMUBA</title>
+    <!-- Font Google -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <!-- Ikon FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <!-- Link CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- LOADING SCREEN -->
+    <div class="loader" id="loader">
+        <div class="loader-content">
+            <div class="loader-spinner"></div>
+            <h2>Memuat Website...</h2>
+        </div>
+    </div>
+
+    <!-- NAVIGASI -->
+    <nav>
+        <div class="logo">XII <span>TKJ</span></div>
+        <div class="menu-toggle" id="mobile-menu">
+            <i class="fas fa-bars"></i>
+        </div>
+        <ul id="nav-list">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#struktur">Struktur</a></li>
+            <li><a href="#anggota">Anggota</a></li>
+            <li><a href="#piket">Piket</a></li>
+            <li><a href="#pembelajaran">Materi</a></li>
+            <li><a href="#gallery">Galeri</a></li>
+            <li><a href="#contact">Kontak</a></li>
+            <li><button class="dark-mode-toggle" id="dark-mode-btn">
+                <i class="fas fa-moon"></i>
+            </button></li>
+        </ul>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section id="home" class="hero">
+        <div class="hero-bg" id="heroBg"></div>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1>Selamat Datang di Web Kelas XII TKJ</h1>
+            <p>Website resmi kelas XII TKJ SMUBA. Tempat berbagi informasi, jadwal, dan materi pembelajaran.</p>
+            <a href="#anggota" class="btn">Lihat Anggota</a>
+        </div>
+    </section>
+
+    <!-- STRUKTUR ORGANISASI -->
+    <section id="struktur" class="reveal">
+        <h2 class="section-title">Struktur Organisasi</h2>
+        <div class="org-container">
+            <div class="card">
+                <img src="https://via.placeholder.com/100" alt="Wali Kelas">
+                <h3>Bu Venny Ekasari</h3>
+                <p>Wali Kelas</p>
+            </div>
+            <div class="card">
+                <img src="https://via.placeholder.com/100" alt="Ketua">
+                <h3>Nila Nur Rahmawati</h3>
+                <p>Ketua Kelas</p>
+            </div>
+            <div class="card">
+                <img src="https://via.placeholder.com/100" alt="Wakil">
+                <h3>Jessica Dwi Novitasari</h3>
+                <p>Wakil Ketua</p>
+            </div>
+            <div class="card">
+                <img src="https://via.placeholder.com/100" alt="Sekretaris">
+                <h3>Serina Ananda Purti</h3>
+                <p>Sekretaris</p>
+            </div>
+            <div class="card">
+                <img src="https://via.placeholder.com/100" alt="Bendahara">
+                <h3>Laili Alfi Hidayati</h3>
+                <p>Bendahara</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ANGGOTA KELAS -->
+    <section id="anggota" style="background-color: #e2e8f0;" class="reveal">
+        <h2 class="section-title">Anggota Kelas</h2>
+        <div class="search-container">
+            <input type="text" class="search-input" id="search-member" placeholder="Cari nama anggota...">
+        </div>
+        <div class="members-grid" id="members-grid">
+            <div class="member-item">
+                <h4>1. AHmad Maulana Habibi</h4>
+                <p>Anggota</p>
+            </div>
+            <div class="member-item">
+                <h4>2. Alexa Putri Rulia</h4>
+                <p>Anggota</p>
+            </div>
+            <div class="member-item">
+                <h4>3. Anik Widhi Astuti</h4>
+                <p>Anggota</p>
+            </div>
+            <div class="member-item">
+                <h4>4. Ely Rahmawati</h4>
+                <p>Anggota</p>
+            </div>
+            <div class="member-item">
+                <h4>5. Eva Dwi Satpaningsih</h4>
+                <p>Anggota</p>
+            </div>
+            <div class="member-item">
+                <h4>6. Faris Kurniawan</h4>
+                <p>Anggota</p>
+            </div>
+            <div class="member-item">
+                <h4>7. Habib Mushlih Khirul Anam</h4>
+                <p>Anggota</p>
+            </div>
+            <div class="member-item">
+                <h4>8. Handika Dwi Purniati Sari</h4>
+                <p>Anggota</p>
+            </div>
+            <div class="member-item">
+                <h4>9. Heni Neneng Lestari</h4>
+                <p>Anggota</p>
+            </div>
+            <div class="member-item">
+                <h4>10. Heri Galih Setiawan</h4>
+                <p>Anggota</p>
+            </div>
+            <div class="member-item">
+                <h4>11. Jessica Dwi Novitasari</h4>
+                <p>Anggota</p>
+            </div>
+            <div class="member-item">
+                <h4>12. Laili Alfi Hidayati</h4>
+                <p>Anggota</p>
+            </div>
+            <div class="member-item">
+                <h4>13. Linawati Ayu Qoiriah</h4>
+                <p>Anggota</p>
+            </div>
+            <div class="member-item">
+                <h4>14. Muhammad Nino Saputra</h4>
+                <p>Anggota</p>
+            </div>
+            <div class="member-item">
+                <h4>15. Muhammad Raihan Muqorrobin</h4>
+                <p>Anggota</p>
+            </div>
+            <div class="member-item">
+                <h4>16. Mukhammad Reza Davik Aska</h4>
+                <p>Anggota</p>
+            </div>
+            <div class="member-item">
+                <h4>17. Nila Nur Rahmawati</h4>
+                <p>Anggota</p>
+            </div>
+            <div class="member-item">
+                <h4>18. Novia Iswatun Nikmah</h4>
+                <p>Anggota</p>
+            </div>
+            <div class="member-item">
+                <h4>19. Serina Ananda Putri</h4>
+                <p>Anggota</p>
+            </div>
+            <div class="member-item">
+                <h4>20. Yuanita Dwi Ratnasari</h4>
+                <p>Anggota</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- JADWAL PIKET -->
+    <section id="piket" class="reveal">
+        <h2 class="section-title">Jadwal Piket</h2>
+        <div class="table-container">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Hari</th>
+                        <th>Anggota Piket</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Senin</td>
+                        <td>Anik, Eva, Habibi, Raihan</td>
+                    </tr>
+                    <tr>
+                        <td>Selasa</td>
+                        <td>Novia, Handika, Faris, Yuanita</td>
+                    </tr>
+                    <tr>
+                        <td>Rabu</td>
+                        <td>Ely, Lina, Jessica, Laili, Nanda</td>
+                    </tr>
+                    <tr>
+                        <td>Kamis</td>
+                        <td>Galih, Heni, Reza, Alexa</td>
+                    </tr>
+                    <tr>
+                        <td>Jumat</td>
+                        <td>Nila, Nino</td>
+                    </tr>
+                    <tr>
+                        <td>Sabtu</td>
+                        <td>Sabtu Bersih</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <!-- PEMBELAJARAN -->
+    <section id="pembelajaran" style="background-color: #f8fafc;" class="reveal">
+        <h2 class="section-title">Jadwal Pembelajaran</h2>
+        <ul class="learning-list">
+            <li class="learning-item">
+                <h3>Senin</h3>
+                <p>PKK, PKN.</p>
+            </li>
+            <li class="learning-item">
+                <h3>Selasa</h3>
+                <p>Matematika, Bahasa Inggris, Produktif TKJ.</p>
+            </li>
+            <li class="learning-item">
+                <h3>Rabu</h3>
+                <p>Bahasa Indonesia, Produktif TKJ.</p>
+            </li>
+            <li class="learning-item">
+                <h3>Kamis</h3>
+                <p>PAI, Bahasa Inggris, Bahasa Jawa.</p>
+            </li>
+            <li class="learning-item">
+                <h3>Jum'at</h3>
+                <p>Produktif TKJ.</p>
+            </li>
+            <li class="learning-item">
+                <h3>Sabtu</h3>
+                <p>Produktif TKJ.</p>
+            </li>
+        </ul>
+    </section>
+
+    <!-- GALERI FOTO -->
+    <section id="gallery" class="reveal">
+        <h2 class="section-title">Galeri Kelas</h2>
+        <div class="gallery-grid">
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60" alt="Foto 1">
+            </div>
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60" alt="Foto 2">
+            </div>
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1531482615713-2afd69097998?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60" alt="Foto 3">
+            </div>
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60" alt="Foto 4">
+            </div>
+        </div>
+    </section>
+
+    <!-- MEDIA SOSIAL -->
+    <section id="sosmed" class="social-section reveal">
+        <h2>Our media social</h2>
+        <div class="social-icons">
+            <a href="https://instagram.com" target="_blank" class="social-btn" title="Instagram">
+                <i class="fab fa-instagram"></i>
+            </a>
+            <a href="https://TikTok.com" target="_blank" class="social-btn" title="TikTok">
+                <i class="fab fa-tiktok"></i>
+            </a>
+            <a href="https://youtube.com" target="_blank" class="social-btn" title="YouTube">
+                <i class="fab fa-youtube"></i>
+            </a>
+        </div>
+    </section>
+
+    <!-- KONTAK -->
+    <section id="contact" class="reveal">
+        <h2 class="section-title">Hubungi Kami</h2>
+        <div class="contact-form">
+            <form>
+                <div class="form-group">
+                    <label>Nama</label>
+                    <input type="text" placeholder="Masukkan nama Anda">
+                </div>
+                <div class="form-group">
+                    <label>Email</label>
+                    <input type="email" placeholder="Masukkan email Anda">
+                </div>
+                <div class="form-group">
+                    <label>Pesan</label>
+                    <textarea rows="5" placeholder="Tulis pesan Anda"></textarea>
+                </div>
+                <button type="submit" class="btn" style="width: 100%;">Kirim Pesan</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>&copy; 2023 Kelas XII TKJ. Dibuat dengan ❤️ dan ☕.</p>
+    </footer>
+
+    <!-- BACK TO TOP BUTTON -->
+    <a href="#home" class="back-to-top" id="backToTop">
+        <i class="fas fa-arrow-up"></i>
+    </a>
+
+    <!-- Link JavaScript -->
+    <script src="js/script.js"></script>
+</body>
+</html>
